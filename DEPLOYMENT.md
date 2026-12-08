@@ -92,3 +92,7 @@ npx vite preview          # http://localhost:4173/
 ```
 
 To build for a sub-path host instead of a domain root, set `VITE_BASE_PATH=/ApplyFlow/`.
+
+## Next steps
+
+Email forwarding (Postmark) and Google sign-in: see [SETUP-EMAIL-AND-GOOGLE.md](SETUP-EMAIL-AND-GOOGLE.md).
